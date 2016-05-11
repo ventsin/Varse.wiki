@@ -9,4 +9,4 @@ The binaries are varse-s.lib and varse-d.lib. The -s token indicates the static 
 Varse.hpp itself is only a mean to fit the library under the standard in which it was released, all it does is include the Parser.hpp file. And that is really all there is to the library, Parser.hpp and .cpp files. Adding these to the project should work for most cases.
 
 # C++11
-The library uses C++11 features, such as support for lambda expressions, so in order to build it, you'll need a compiler that supports those features. A table of supported features and compilers for reference can be found here:<http://en.cppreference.com/w/cpp/compiler_support>.
+The library uses C++11 features, such as support for lambda expressions, so in order to build it, you'll need a compiler that supports those features. A table of supported features and compilers for reference can be found here: <http://en.cppreference.com/w/cpp/compiler_support>.
