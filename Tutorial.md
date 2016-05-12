@@ -63,7 +63,7 @@ int main(int argc, char* argv[])
 	va::Parser parser;
 
 	parser.setToken("/name", std::function<void(std::string)>([&](std::string next)
-		{name = next; }));`
+		{name = next; }));
 
 	parser.setToken("/age", std::function<void(int)>([&](int next)
 		{age = next; }));
