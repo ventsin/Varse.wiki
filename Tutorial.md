@@ -30,10 +30,9 @@ To do something with this token, let's feed the parser some arguments:
 parser.parse(argc, argv);
 ```
 
-We're passing the program's arguments to the parser, and if one of these arguments matches a registered token, it's function will be called with the next argument as a parameter.
-the parse function will return true if everything was correctly parsed and false if we run out of arguments after a token has been found and has not been called yet (or if there are no arguments (see ignore mode)).
+We're passing the program's arguments to the parser, and if one of these arguments matches a registered token, it's function will be called with the next argument as a parameter. The parse function will return true if everything was correctly parsed and false if we run out of arguments after a token has been found and has not been called yet -or if there are no arguments, see ignore mode-.
 
-On a side note, the string received might contain a number or maybe an incorrect encoding, wide strings will be supported in the near future. The token types that actually do some checking are the numeric types, if for instance, a token of type int is found but next argument is a string with non-numeric text (e.g. "eb42"), the token function will not be called, because the next argument will not be converted. Same goes for float tokens.
+On a side note, the string received might contain a number or maybe an incorrect encoding, wide strings might be supported someday. The token types that actually do some checking are the numeric types, if for instance, a token of type int is found but next argument is a string with non-numeric text (e.g. "eb42"), the token function will not be called, because the next argument will not be converted. Same goes for float tokens.
 
 
 After the call to parse returns, the rest of the program can flow normally, the Parser object can be destroyed, should you want to.
